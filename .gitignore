@@ -1,0 +1,76 @@
+# --- SECURITY & SENSITIVE DATA (CRITICAL) ---
+# Never commit your actual API keys or service account files
+.env
+.env.local
+.env.*.local
+credentials.json
+*.key
+*.pem
+service-account.json
+
+# --- PYTHON (Backend) ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- NODE / REACT (Frontend) ---
+node_modules/
+/dist
+/dist-ssr
+/build
+*.local
+.npm
+.eslintcache
+
+# --- FIREBASE ---
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+
+# --- LOGS ---
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- EDITOR / SYSTEM ---
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.bak
+*.tmp
+
+# --- TESTING ---
+/coverage
+.nyc_output
